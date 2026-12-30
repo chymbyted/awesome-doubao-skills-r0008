@@ -10,12 +10,11 @@ PaymentDesk 付款审批核对助手：读取待审批付款申请与供应商�
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p99/releases/latest/download/skill.zip)
 ## internal-comms
 
-Internal communications toolkit: writing company newsletters, announcements, and internal FAQ answers from team source notes.
+Internal communications writing skill: 3P updates, company newsletters, FAQs, status reports and partner notices.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0008-p75)
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p180)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0008-p75/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p180/releases/latest/download/skill.zip)
 ## ops-rounds-digest
 
 运维巡检记录汇总助手：读取值班巡检记录目录，按 P1/P2/P3/提示 分级并生成巡检周报。
