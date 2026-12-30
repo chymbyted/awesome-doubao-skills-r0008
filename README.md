@@ -10,8 +10,8 @@ PaymentDesk 付款审批核对助手：读取待审批付款申请与供应商�
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p64/releases/latest/download/skill.zip)
 ## internal-comms
 
-Resources for writing internal communications in the formats our company likes: 3P updates, company newsletters, FAQ answers, status reports, leadership updates and general announcements.
+Internal communications toolkit: writing company newsletters, announcements, and internal FAQ answers from team source notes.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0008-p47)
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p75)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0008-p47/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p75/releases/latest/download/skill.zip)
