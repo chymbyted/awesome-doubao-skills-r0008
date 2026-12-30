@@ -23,3 +23,11 @@ Internal communications toolkit: writing company newsletters, announcements, and
 [Skill 仓库](https://github.com/chymbyted/skill-r0008-p144)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p144/releases/latest/download/skill.zip)
+
+## client-audit
+
+client-audit：豆包工作桌面端客户端环境体检技能，读取本机客户端构建清单与运行时组件清单并生成 Markdown 环境检查报告。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p165)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p165/releases/latest/download/skill.zip)
