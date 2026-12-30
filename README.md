@@ -30,3 +30,11 @@ client-audit：豆包工作桌面端客户端环境体检技能，读取本机�
 [Skill 仓库](https://github.com/chymbyted/skill-r0008-p165)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p165/releases/latest/download/skill.zip)
+
+## doc-coauthoring
+
+Structured co-authoring workflow for long-form documents such as model cards, specs and release notes: context gathering, section-by-section drafting, and reader review.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p188)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p188/releases/latest/download/skill.zip)
