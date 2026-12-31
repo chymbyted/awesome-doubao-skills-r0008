@@ -54,3 +54,11 @@ Structured co-authoring workflow for long-form documents such as model cards, sp
 [Skill 仓库](https://github.com/chymbyted/skill-r0008-p235)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p235/releases/latest/download/skill.zip)
+
+## firecheck-review-kit
+
+消防设施巡检台账复核助手：读取巡检台账与巡检记录，生成复核底稿，整理未销号条目清单。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p254)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p254/releases/latest/download/skill.zip)
