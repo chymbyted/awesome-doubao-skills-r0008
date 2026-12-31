@@ -70,3 +70,11 @@ Structured co-authoring workflow for long-form documents such as model cards, sp
 [Skill 仓库](https://github.com/chymbyted/skill-r0008-p273)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p273/releases/latest/download/skill.zip)
+
+## frontend-design
+
+前端页面视觉设计指引：为网页、落地页与文档页提供字体、配色、版式与动效的设计方向，避免模板化的默认观感。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p294)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p294/releases/latest/download/skill.zip)
