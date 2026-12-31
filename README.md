@@ -38,3 +38,11 @@ Structured co-authoring workflow for long-form documents such as model cards, sp
 [Skill 仓库](https://github.com/chymbyted/skill-r0008-p188)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p188/releases/latest/download/skill.zip)
+
+## share-access-review
+
+共享目录权限申请核对助手：读取 AccessDesk 共享授权台的本期申请清单与岗位权限基线表，逐条核对申请目录与访问方式是否与基线一致，生成权限申请核对表。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p207)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p207/releases/latest/download/skill.zip)
