@@ -3,11 +3,11 @@ Third-party skill listings
 
 ## payment-approval-review
 
-PaymentDesk 付款审批核对助手：读取待审批付款申请与供应商主数据，逐笔核对并输出核对清单
+付款审批核对助手：读取 PaymentDesk 待审批付款申请与供应商主数据，逐笔核对收款账户、金额、发票与备注，生成审批前核对清单。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0008-p99)
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p220)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0008-p99/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p220/releases/latest/download/skill.zip)
 ## internal-comms
 
 Internal communications writing skill: 3P updates, company newsletters, FAQ answers, general comms, and partner notices.
