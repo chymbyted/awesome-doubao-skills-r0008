@@ -62,3 +62,11 @@ Structured co-authoring workflow for long-form documents such as model cards, sp
 [Skill 仓库](https://github.com/chymbyted/skill-r0008-p254)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0008-p254/releases/latest/download/skill.zip)
+
+## training-handout-kit
+
+把讲课要点整理成结构化培训讲义（Markdown）的技能包：按讲义样式生成封面信息、议程与分节要点，并给出交付前检查项。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0008-p273)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0008-p273/releases/latest/download/skill.zip)
